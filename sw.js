@@ -1,12 +1,12 @@
 // Service worker for the Higher Administration & IT revision app.
 // Relative paths so it works at cazzam15.github.io/Admin/ (scope = the folder this file is in).
-const CACHE_NAME = 'hadmin-v1';
+const CACHE_NAME = 'hadmin-v2';
 const ASSETS = [
   './',
   './index.html',
-  './assets/styles.css?v=1',
-  './assets/data.js?v=1',
-  './assets/app.js?v=1',
+  './assets/styles.css?v=2',
+  './assets/data.js?v=2',
+  './assets/app.js?v=2',
   './manifest.json',
   './icon-192.png',
   './icon-512.png'
